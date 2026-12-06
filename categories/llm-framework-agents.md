@@ -14,6 +14,12 @@ Focus on **production maturity** – tracing, error recovery, streaming, async s
   [GitHub](https://github.com/deepset-ai/haystack) [Docs](https://docs.haystack.deepset.ai/docs/intro)  
   `language:Python` `deploy:library,k8s` `focus:llm,rag` `maturity:established`
 
+- **Kimss Forge** – MIT Python agent harness for local multi-turn tool loops on any OpenAI-compatible endpoint; optional one-line production gateway for identity and kill switch.
+  [GitHub](https://github.com/kimss-ai/kimss-forge) [Docs](https://kimss.ai/docs/agent_harness)
+  language:Python deploy:library ocus:llm,agents maturity:growing
+
+  `language:Python` `deploy:library` `focus:llm,agents` `maturity:growing`
+
 - **LangChain** – Modular framework for LLM chains, agents, tools, RAG and memory. Massive ecosystem but higher complexity.  
   [GitHub](https://github.com/langchain-ai/langchain) [Docs](https://python.langchain.com/docs/)  
   `language:Python,JS` `deploy:library` `focus:llm,agents,rag` `maturity:enterprise`
