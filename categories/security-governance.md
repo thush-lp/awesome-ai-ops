@@ -18,6 +18,10 @@ Focus on **infrastructure‑level controls** – policy‑as‑code, fine‑grai
   [GitHub](https://github.com/NVIDIA/NeMo-Guardrails) [Docs](https://docs.nvidia.com/nemo/guardrails/latest/index.html)
   `language:Python` `deploy:library,service` `focus:llm,guardrails,security` `maturity:enterprise`
 
+- **NeoMundi Evidence Gateway** – Offline verification of signed evidence archives produced by NeoMundi for AI runtime reviews.
+  [GitHub](https://github.com/neomundi-io/neomundi-evidence-gateway) [Docs](https://neomundi-io.github.io/neomundi-evidence-gateway/)
+  `language:Python` `deploy:cli,library` `focus:governance,llm` `maturity:early`
+
 - **OpenFGA** – Zanzibar‑inspired fine‑grained authorisation for relationships ("user X edits document Y"). Scalable tuple store.  
   [GitHub](https://github.com/openfga/openfga) [Docs](https://openfga.dev/docs)  
   `language:Go` `deploy:k8s,docker` `focus:governance,security` `maturity:enterprise`
